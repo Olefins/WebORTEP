@@ -6,3 +6,10 @@ WebORTEP uses the original [ORTEP-III](https://github.com/ornl-ndav/ortep) engin
 
 All processing takes place locally in the browser, which makes it particularly appropriate for unpublished X-ray data. This design means that it can be used directly from GitHub Pages hosted here: https://olefins.github.io/WebORTEP/ 
 If you prefer to self-host simply place the files in a folder and use your favorite webserver. (for instance, python3 -m http.server 8000)
+
+**Source provenance**
+Modifications were introduced to both the original ORTEP-III Fortran code and the f2c-translated C code. The distributed engine is built from the modified C implementation. Modifications to the original ORTEP-III engine are primarily concerned with exposing internal atom and bond information, increasing internal array capacities, and enabling headless execution in a web browser.
+
+Modifications directly affecting graphical output are limited principally to extension of the PostScript color palette, individual bond suppression, selective filtering of automatic bonds, and adaptations to PostScript page and pen-width handling.
+
+The original algorithms for crystallographic symmetry, molecular growth, thermal ellipsoid construction, projection, bond geometry, and hidden-line elimination are retained. Wherever possible, additional WebORTEP functionality is implemented through the generation of existing native ORTEP instructions rather than modification of the underlying drawing algorithms to preserve a faithful ORTEP-III output.
