@@ -8,6 +8,7 @@ All processing takes place locally in the browser, which makes it particularly a
 If you prefer to self-host simply place the files in a folder and use your favorite webserver. (for instance, python3 -m http.server 8000)
 
 **Source provenance**
+
 Modifications were introduced to both the original ORTEP-III Fortran code and the f2c-translated C code. The distributed engine is built from the modified C implementation. Modifications to the original ORTEP-III engine are primarily concerned with exposing internal atom and bond information, increasing internal array capacities, and enabling headless execution in a web browser.
 
 Modifications directly affecting graphical output are limited principally to extension of the PostScript color palette, individual bond suppression, selective filtering of automatic bonds, and adaptations to PostScript page and pen-width handling.
